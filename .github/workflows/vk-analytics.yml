@@ -2,6 +2,9 @@ name: Collect VK analytics
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '15 9 * * *'
+      timezone: Asia/Yekaterinburg
   push:
     branches: [main]
     paths:
