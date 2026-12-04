@@ -626,5 +626,21 @@
       "saves": 4,
       "follower_count_1d": 6
     }
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-04",
+    "published": "2026-12-04",
+    "month": "2026-12",
+    "contentId": "meh-012",
+    "project": "main",
+    "platform": "ВК",
+    "title": "Новогодние пижамы",
+    "format": "Карусель",
+    "source": "VK API",
+    "views": 67,
+    "likes": 9,
+    "comments": 0,
+    "shares": 0
   }
 ]
