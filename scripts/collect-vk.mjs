@@ -49,7 +49,7 @@ export async function collectVk(dataDir, token, fetchPost = fetch, now = new Dat
   for (const target of targets) {
     const link = target.externalType + ':' + target.externalId;
     if (!Object.hasOwn(methods, target.externalType) ||
-        !/^[1-9]\d*_[1-9]\d*$/.test(target.externalId) || !cards.has(target.id) ||
+        !/^-?[1-9]\d*_[1-9]\d*$/.test(target.externalId) || !cards.has(target.id) ||
         (target.date != null && !/^\d{4}-\d{2}-\d{2}$/.test(target.date)) ||
         seenCards.has(target.id) || seenLinks.has(link)) {
       throw new Error('Invalid or duplicate VK publication link in publications.json');

@@ -10,7 +10,7 @@ if (!token) {
     console.log('Linked VK publications collected: ' + count);
   } catch (error) {
     const message = error instanceof Error ? error.message : '';
-    const safe = /^(Invalid or duplicate VK publication link in publications\.json|(wall\.getById|video\.get): (HTTP \d{3}|VK API error (\d+|unknown)|invalid VK response)|VK (wall|clip) \d+_\d+: (requested post missing from response|no publication date returned|no counters returned))$/;
+    const safe = /^(Invalid or duplicate VK publication link in publications\.json|(wall\.getById|video\.get): (HTTP \d{3}|VK API error (\d+|unknown)|invalid VK response)|VK (wall|clip) -?\d+_\d+: (requested post missing from response|no publication date returned|no counters returned))$/;
     console.error(safe.test(message) ? message : 'VK collection failed before producing an analytics file.');
     process.exitCode = 1;
   }

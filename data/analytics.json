@@ -1259,5 +1259,21 @@
     "shares": 0,
     "saves": 0,
     "follower_count_1d": 0
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-06",
+    "published": "2026-12-06",
+    "month": "2026-12",
+    "contentId": "cartoons-kostya-piks-09",
+    "project": "cartoons",
+    "platform": "ВК",
+    "title": "Костя и Пикс | Серия 9. Снеговик без носа",
+    "format": "Клип",
+    "source": "VK API",
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
   }
 ]
