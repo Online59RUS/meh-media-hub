@@ -22,7 +22,7 @@ jobs:
           node --input-type=module <<'JS'
           const token = process.env.VK_SERVICE_TOKEN?.trim();
           if (!token) throw new Error('VK_SERVICE_TOKEN is missing');
-          const ids = ['614038_456239287', '614038_456239279'];
+          const ids = ['-243741462_456239026'];
           const wanted = new Set(ids);
           const idOf = object => [object?.owner_id, object?.id].join('_');
           const counter = value => {
@@ -51,7 +51,7 @@ jobs:
             return Array.isArray(result.value?.items) ? result.value.items : Array.isArray(result.value) ? result.value : [];
           }
           const video = await get('video.get', { videos: ids.join(','), extended: '1' });
-          const wall = await get('wall.get', { owner_id: '614038', filter: 'owner', count: '100' });
+          const wall = {};
           const found = new Map(items(video).filter(item => wanted.has(idOf(item))).map(item => [idOf(item), item]));
           const matches = [];
           for (const post of items(wall)) {
@@ -63,7 +63,7 @@ jobs:
           }
           const result = {
             'video.get': video.value ? ids.map(id => found.has(id)
-              ? { id, found: true, type: found.get(id).type ?? null, ...metrics(found.get(id)) }
+              ? { id, found: true, type: found.get(id).type ?? null, title: found.get(id).title ?? null, descriptionStart: (found.get(id).description ?? '').slice(0, 180), published: found.get(id).date ?? null, ...metrics(found.get(id)) }
               : { id, found: false }) : video,
             'wall.get': wall.value ? { inspected: items(wall).length, matches } : wall
           };
