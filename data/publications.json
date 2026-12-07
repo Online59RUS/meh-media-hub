@@ -124,5 +124,12 @@
     "platform": null,
     "source": "Подтверждение автора",
     "formatActual": "Две сторис: командировка и овсянка"
+  },
+  {
+    "id": "meh-003",
+    "date": "2026-12-07",
+    "platform": "Instagram",
+    "source": "Windsor.ai",
+    "externalId": "17951555592379771"
   }
 ]
