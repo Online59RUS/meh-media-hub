@@ -113,8 +113,10 @@
   {
     "id": "meh-003",
     "date": "2026-12-07",
-    "platform": null,
-    "source": "Подтверждение автора"
+    "platform": "ВК",
+    "source": "Подтверждение автора",
+    "externalId": "614038_456239295",
+    "externalType": "clip"
   },
   {
     "id": "story-7",
