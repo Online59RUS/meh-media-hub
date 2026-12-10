@@ -2016,13 +2016,13 @@
     "project": "main",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "views": 43,
-    "reach_1d": 35,
+    "views": 45,
+    "reach_1d": 37,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saves": 0,
-    "partial": true
+    "follower_count_1d": 0
   },
   {
     "type": "mediaSnapshot",
