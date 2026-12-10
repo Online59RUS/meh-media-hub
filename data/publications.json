@@ -131,5 +131,14 @@
     "platform": "Instagram",
     "source": "Windsor.ai",
     "externalId": "17951555592379771"
+  },
+  {
+    "id": "cartoons-kostya-piks-comic-01",
+    "date": "2026-12-10",
+    "platform": "ВК",
+    "source": "Подтверждение автора",
+    "externalId": "-243741462_14",
+    "externalType": "wall",
+    "formatActual": "Комикс / карусель"
   }
 ]
