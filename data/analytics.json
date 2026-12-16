@@ -3714,8 +3714,8 @@
     "title": "Новогодние пижамы",
     "format": "Карусель",
     "source": "VK API",
-    "views": 3031,
-    "likes": 45,
+    "views": 3036,
+    "likes": 46,
     "comments": 0,
     "shares": 0
   },
@@ -3730,7 +3730,7 @@
     "title": "Хоккей или футбол",
     "format": "Клип",
     "source": "VK API",
-    "views": 262,
+    "views": 263,
     "likes": 5,
     "comments": 1,
     "shares": 0
@@ -3746,7 +3746,7 @@
     "title": "Пирожки из роти",
     "format": "Клип",
     "source": "VK API",
-    "views": 1663,
+    "views": 1664,
     "likes": 4,
     "comments": 4,
     "shares": 1
@@ -3762,7 +3762,7 @@
     "title": "Первый выезд Евы",
     "format": "Клип",
     "source": "VK API",
-    "views": 2650,
+    "views": 2652,
     "likes": 11,
     "comments": 1,
     "shares": 0
@@ -3778,7 +3778,7 @@
     "title": "Ростов моими глазами",
     "format": "CAROUSEL_ALBUM",
     "source": "VK API",
-    "views": 919,
+    "views": 920,
     "likes": 18,
     "comments": 0,
     "shares": 1
@@ -3794,7 +3794,7 @@
     "title": "Эксперимент GTA",
     "format": "CAROUSEL_ALBUM",
     "source": "VK API",
-    "views": 811,
+    "views": 812,
     "likes": 8,
     "comments": 4,
     "shares": 0
@@ -3826,7 +3826,7 @@
     "title": "Пробежка в Ростове",
     "format": "Клип",
     "source": "VK API",
-    "views": 187,
+    "views": 189,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -3842,7 +3842,7 @@
     "title": "Семейный концерт",
     "format": "Клип",
     "source": "VK API",
-    "views": 739,
+    "views": 741,
     "likes": 9,
     "comments": 2,
     "shares": 0
@@ -3858,7 +3858,7 @@
     "title": "Цель встречи",
     "format": "Клип",
     "source": "VK API",
-    "views": 303,
+    "views": 305,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -3874,7 +3874,7 @@
     "title": "Домашняя шаурма",
     "format": "Клип",
     "source": "VK API",
-    "views": 1118,
+    "views": 1125,
     "likes": 8,
     "comments": 2,
     "shares": 0
@@ -3906,7 +3906,7 @@
     "title": "Ночная овсянка",
     "format": "Клип",
     "source": "VK API",
-    "views": 313,
+    "views": 316,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -3922,7 +3922,7 @@
     "title": "Костя и Пикс | Комикс № 1. «Подарок для Пикса»",
     "format": "Карусель",
     "source": "VK API",
-    "views": 53,
+    "views": 71,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -3938,8 +3938,8 @@
     "title": "Пробежка на ВДНХ",
     "format": "Клип",
     "source": "VK API",
-    "views": 185,
-    "likes": 13,
+    "views": 189,
+    "likes": 14,
     "comments": 1,
     "shares": 0
   },
@@ -3954,7 +3954,7 @@
     "title": "Ролик про тренинг",
     "format": "Клип",
     "source": "VK API",
-    "views": 218,
+    "views": 240,
     "likes": 8,
     "comments": 0,
     "shares": 0
@@ -4127,5 +4127,37 @@
     "shares": 0,
     "avgWatchTimeMs": 14571,
     "skipRateRaw": 0.328
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-16",
+    "published": "2026-12-16",
+    "month": "2026-12",
+    "contentId": "meh-kras-run-1216",
+    "project": "main",
+    "platform": "ВК",
+    "title": "Беговой центр в Красноярске",
+    "format": "Клип",
+    "source": "VK API",
+    "views": 90,
+    "likes": 6,
+    "comments": 2,
+    "shares": 0
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-16",
+    "published": "2026-12-16",
+    "month": "2026-12",
+    "contentId": "ne-vruchnuyu-456239017",
+    "project": "commercial",
+    "platform": "ВК",
+    "title": "НЕ ВРУЧНУЮ. — ролик ВК (название уточнить)",
+    "format": "Клип",
+    "source": "VK API",
+    "views": 10,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
   }
 ]
