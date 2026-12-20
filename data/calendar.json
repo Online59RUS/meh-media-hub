@@ -57,7 +57,8 @@
     "status": "Опубликовано",
     "notes": "",
     "publishedPlatforms": [
-      "ВК"
+      "ВК",
+      "Instagram"
     ]
   },
   {
@@ -307,7 +308,8 @@
     "status": "Опубликовано",
     "notes": "Первый комикс между мультфильмами. 6 карточек по индикатору публикации. ВК: https://vk.ru/wall-243741462_14",
     "publishedPlatforms": [
-      "ВК"
+      "ВК",
+      "Instagram"
     ]
   },
   {
@@ -599,5 +601,215 @@
     "publish": "2026-12-28",
     "shoot": null,
     "notes": "Обязательный ролик, дата публикации предварительная. Центр, набережная Исети, городской пруд; маршрут и день съёмки выбрать по фактическим условиям. Локальный полезный сюжет, живые кадры, Instagram и ВК."
+  },
+  {
+    "id": "ig-17986108026128598",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Заметки, идеи, задачи — всё вперемешку?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18155533069586340",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Хватит заполнять одинаковые данные вручную.",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18159624499538515",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Зачем копировать один и тот же текст несколько раз?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18001340328024185",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Не знаешь, за какую задачу взяться?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18178299880454988",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Финал.pdf",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18149004694595833",
+    "project": "commercial",
+    "publish": "2026-12-18",
+    "title": "Зачем делать скриншот всего экрана, если нужна только его часть?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18137077636838591",
+    "project": "commercial",
+    "publish": "2026-12-19",
+    "title": "Шесть фотографий — одно название.",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18352421203278902",
+    "project": "commercial",
+    "publish": "2026-12-19",
+    "title": "Как выбирать статус в Excel без повторного набора?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18662129800023684",
+    "project": "commercial",
+    "publish": "2026-12-19",
+    "title": "Как получить от ChatGPT полезный черновик письма?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18123859531958321",
+    "project": "commercial",
+    "publish": "2026-12-19",
+    "title": "Закрыл нужную вкладку? Нажми Ctrl + Shift + T. Ещё одно нажатие вернёт вкладку, которую закрыл перед ней.",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18352399111285666",
+    "project": "commercial",
+    "publish": "2026-12-19",
+    "title": "Как быстро сложить числа в Excel?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18123807128469739",
+    "project": "commercial",
+    "publish": "2026-12-20",
+    "title": "Как напомнить клиенту об оплате без грубости и давления?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-17922879636518547",
+    "project": "commercial",
+    "publish": "2026-12-20",
+    "title": "Скачал файл и не помнишь, куда он делся?",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
+  },
+  {
+    "id": "ig-18085094249735826",
+    "project": "commercial",
+    "publish": "2026-12-20",
+    "title": "Считаешь скидку на калькуляторе? В Excel достаточно одной формулы:",
+    "category": "Коммерческий аккаунт",
+    "format": "Reels",
+    "shoot": null,
+    "status": "Опубликовано",
+    "notes": "Импорт Windsor.ai. Соответствие публикации ВК не подтверждено.",
+    "topic": "Автоматизация",
+    "publishedPlatforms": [
+      "Instagram"
+    ]
   }
 ]
