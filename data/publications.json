@@ -10,7 +10,8 @@
     "date": "2026-12-04",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "18176157703404657"
+    "externalId": "18176157703404657",
+    "url": "https://www.instagram.com/p/DgiGUMYCPNi/"
   },
   {
     "id": "story-3",
@@ -131,7 +132,8 @@
     "date": "2026-12-07",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "17951555592379771"
+    "externalId": "17951555592379771",
+    "url": "https://www.instagram.com/reel/DgooNKosqwf/"
   },
   {
     "id": "cartoons-kostya-piks-comic-01",
@@ -155,7 +157,8 @@
     "date": "2026-12-12",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "18065408771546776"
+    "externalId": "18065408771546776",
+    "url": "https://www.instagram.com/reel/Dg2XyxPItrR/"
   },
   {
     "id": "meh-training-1212",
@@ -171,7 +174,8 @@
     "date": "2026-12-14",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "18121293304819196"
+    "externalId": "18121293304819196",
+    "url": "https://www.instagram.com/reel/Dg66T-bIaip/"
   },
   {
     "id": "meh-kras-run-1216",
@@ -187,14 +191,16 @@
     "date": "2026-12-16",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "18119247089157962"
+    "externalId": "18119247089157962",
+    "url": "https://www.instagram.com/reel/Dg_j5vEoPiq/"
   },
   {
     "id": "meh-001",
     "date": "2026-12-01",
     "platform": "Instagram",
     "source": "Windsor.ai",
-    "externalId": "18000865865835500"
+    "externalId": "18000865865835500",
+    "url": "https://www.instagram.com/reel/DgZ9qTFo7l2/"
   },
   {
     "id": "ne-vruchnuyu-456239017",
@@ -249,5 +255,21 @@
     "date": "2026-12-20",
     "platform": "ВК",
     "source": "Подтверждение автора"
+  },
+  {
+    "id": "meh-talk-run-1215",
+    "date": "2026-12-19",
+    "platform": "Instagram",
+    "source": "Windsor.ai",
+    "externalId": "18052683236831276",
+    "url": "https://www.instagram.com/reel/DhHgjpSIuIl/"
+  },
+  {
+    "id": "meh-skate-akadem-1220",
+    "date": "2026-12-20",
+    "platform": "Instagram",
+    "source": "Windsor.ai",
+    "externalId": "18059507108814795",
+    "url": "https://www.instagram.com/reel/DhKUUCRBnsx/"
   }
 ]
