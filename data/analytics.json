@@ -5600,5 +5600,33 @@
     "likes": 0,
     "comments": 0,
     "shares": 0
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-20",
+    "published": "2026-12-19",
+    "month": "2026-12",
+    "contentId": "meh-talk-run-1215",
+    "project": "main",
+    "platform": "Instagram",
+    "title": "Почему я начал бегать и что мне это даёт",
+    "format": "REELS",
+    "views": 416,
+    "source": "Скриншот профиля Instagram 20.12",
+    "summary": "Только видимый публичный счётчик. Дата публикации 19.12 по календарю, точная дата не подтверждена; охват, удержание и реакции неизвестны."
+  },
+  {
+    "type": "mediaSnapshot",
+    "date": "2026-12-20",
+    "published": "2026-12-16",
+    "month": "2026-12",
+    "contentId": "meh-kras-run-1216",
+    "project": "main",
+    "platform": "Instagram",
+    "title": "Беговой центр в Красноярске",
+    "format": "REELS",
+    "views": 412,
+    "source": "Скриншот профиля Instagram 20.12",
+    "summary": "Виден только счётчик просмотров; остальные метрики не обновлялись."
   }
 ]
