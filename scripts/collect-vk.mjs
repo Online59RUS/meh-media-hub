@@ -6,7 +6,8 @@ const localDate = new Intl.DateTimeFormat('sv-SE', {
 });
 const methods = {
   wall: { name: 'wall.getById', parameter: 'posts' },
-  clip: { name: 'video.get', parameter: 'videos' }
+  clip: { name: 'video.get', parameter: 'videos' },
+  video: { name: 'video.get', parameter: 'videos' }
 };
 
 async function fetchItems(kind, targets, token, fetchPost) {
@@ -47,7 +48,7 @@ export async function collectVk(dataDir, token, fetchPost = fetch, now = new Dat
   const seenLinks = new Set();
 
   for (const target of targets) {
-    const link = target.externalType + ':' + target.externalId;
+    const link = (target.externalType === 'video' ? 'clip' : target.externalType) + ':' + target.externalId;
     if (!Object.hasOwn(methods, target.externalType) ||
         !/^-?[1-9]\d*_[1-9]\d*$/.test(target.externalId) || !cards.has(target.id) ||
         (target.date != null && !/^\d{4}-\d{2}-\d{2}$/.test(target.date)) ||
@@ -60,8 +61,9 @@ export async function collectVk(dataDir, token, fetchPost = fetch, now = new Dat
 
   const items = {
     wall: await fetchItems('wall', targets.filter(target => target.externalType === 'wall'), token, fetchPost),
-    clip: await fetchItems('clip', targets.filter(target => target.externalType === 'clip'), token, fetchPost)
+    clip: await fetchItems('clip', targets.filter(target => target.externalType === 'clip' || target.externalType === 'video'), token, fetchPost)
   };
+  items.video = items.clip;
   for (const target of targets) {
     const label = 'VK ' + target.externalType + ' ' + target.externalId;
     const post = items[target.externalType].get(target.externalId);
